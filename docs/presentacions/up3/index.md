@@ -348,7 +348,7 @@ La sang transporta substàncies; **la sang sencera no entra dins les cèl·lules
   <span>PREGUNTAR</span><b>→</b><span>COMPROVAR</span><b>→</b><span>CONSTRUIR</span><b>→</b><span>EXPLICAR</span>
 </div>
 
-<p><a href="../../activitats/up2/a02_up02/index.md">Recorda l'activitat de la UP2: com arriba tot al seu lloc?</a></p>
+[Recorda l'activitat de la UP2: com arriba tot al seu lloc?](../../activitats/up2/a02_up02/index.md)
 
 <p class="pv-peu">La presentació és una guia de classe. Els productes reals es construeixen sobre paper i cartolina.</p>
 
