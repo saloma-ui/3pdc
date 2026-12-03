@@ -1,19 +1,9 @@
----
-title: "Presentacions"
----
-
 # Presentacions interactives
 
-Aquest espai reuneix les **presentacions per projectar a classe**. Són una guia per pensar, debatre i comprovar idees en grup; les activitats i els productes de l'alumnat continuen essent al quadern, al dossier i en materials físics.
+Presentacions per projectar a classe, amb el motor portable de BGCA. Els alumnes treballen oralment, al quadern i amb materials físics.
 
-## Presentació de prova
-
-- [UP3 · Del que menjam a les nostres cèl·lules](up3/index.md) — Quatre pòsters de processos, un taller d'etiquetes i un gran mural de la nutrició.
+- [UP3 · Del que menjam a les nostres cèl·lules](up3/index.md) — Quatre pòsters, etiquetes alimentàries i un mural final.
 
 ## Com s'utilitzen
 
-Cada bloc ocupa aproximadament una pantalla. Primer es planteja una pregunta, es discuteixen les hipòtesis i només després es mostra la pista o la resposta. Les preguntes de selecció mostren comentaris en clicar l'opció.
-
-La presentació reutilitza els recursos del web (Material for MkDocs, el full d'estil de les presentacions verticals i el JavaScript d'interaccions), **sense modificar** el funcionament de les activitats ja publicades. No requereix que cada alumne tengui ordinador.
-
-Per afegir-ne una altra, es pot crear una pàgina a la carpeta de la unitat dins aquesta secció, emprant l'estructura HTML de seccions i els controls accessibles del model de la UP3.
+Avança amb els botons, les fletxes del teclat (amb el focus dins la presentació) o els gestos tàctils. Els punts permeten saltar a una diapositiva i el botó de pantalla completa amplia la projecció. Quan hi ha revelacions, el botó «Revelar» mostra les idees progressivament i «Anterior» les desfà.
