@@ -36,6 +36,9 @@ nav:
       - Programació: programacio.md
       - Criteris d'avaluació: criteris-avaluacio.md
       - Calendari: calendari.md
+  - Presentacions:
+      - Índex: presentacions/index.md
+      - UP3 · Del menjar a les cèl·lules: presentacions/up3/index.md
   - Activitats:
       - UP1:
           - Índex: activitats/up1/index.md
@@ -67,6 +70,7 @@ markdown_extensions:
 
 extra_css:
   - presentacio.css
+  - presentacions.css
 
 extra_javascript:
   - interaccio.js
