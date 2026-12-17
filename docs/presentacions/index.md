@@ -6,6 +6,8 @@ Presentacions per projectar a classe, amb el motor portable de BGCA. Els alumnes
 
 - [UP3 · P01 · Els aliments i els nutrients](up3/p01/index.md) — Explicació guiada i apunts al quadern.
 
+- [UP3 · P02 · La dieta i l’energia dels aliments](up3/p02/index.md) — Energia, etiquetes i dieta saludable.
+
 ## Com s'utilitzen
 
 Avança amb els botons, les fletxes del teclat (amb el focus dins la presentació) o els gestos tàctils. Els punts permeten saltar a una diapositiva i el botó de pantalla completa amplia la projecció. Quan hi ha revelacions, el botó «Revelar» mostra les idees progressivament i «Anterior» les desfà.
